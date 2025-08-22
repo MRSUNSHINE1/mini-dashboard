@@ -1,0 +1,55 @@
+<div>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="id">ID Compte</label>
+            <input type="text" id="id" name="id" required>
+
+            <label for="services">Types de servives</label>
+            <select name="services" id="services">
+                <option value="likes">Likes</option>
+                <option value="followers">Abonnées</option>
+                <option value="comments">Commentaires</option>
+                <option value="views">Vues</option>
+            </select>
+            <label for="quantity">Quantité</label>
+            <input type="number" id="quantity" name="quantity" required>
+
+            <label>Statut :</label>
+  
+  <label for="pending">En attente</label>
+  <input type="radio" id="pending" name="statut" value="En attente" checked>
+
+  
+  <label for="delivered">Livré</label>
+  <input type="radio" id="delivered" name="statut" value="Livré">
+
+  
+  <label for="canceled">Annulé</label>
+  <input type="radio" id="canceled" name="statut" value="Annulé">
+
+            <label for="date">Date d'achat</label>
+            <input type="date" id="date" name="date" required>
+
+            <input type="submit" value="Enregistrer">
+        </form>
+    </div>
+    <div>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Client</th>
+                    <th>ID</th>
+                    <th>type</th>
+                    <th>Nombre</th>
+                    <th>Statut</th>
+                    <th>Date</th>
+                    <th>Command ID</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
+    </div>

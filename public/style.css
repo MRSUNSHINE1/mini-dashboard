@@ -1,0 +1,349 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a529f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body > div {
+    flex: 1 1 300px;
+    margin: 1rem;
+    background: linear-gradient(120deg, #56ccf2 0%, #2f80ed 100%);
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(30, 60, 114, 0.15);
+    min-width: 200px;
+    min-height: 250px;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    color: #fff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 1.2rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+body > div:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(30, 60, 114, 0.25);
+}
+
+/* Style général du formulaire */
+body > div form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+}
+
+body > div form label {
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+    color: #e3eafc;
+    letter-spacing: 0.03em;
+}
+
+body > div form input,
+body > div form select,
+body > div form textarea {
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: background 0.2s;
+}
+
+body > div form input:focus,
+body > div form select:focus,
+body > div form textarea:focus {
+    background: rgba(255,255,255,0.25);
+}
+
+body > div form button,
+body > div form input[type="submit"] {
+    margin-top: 0.5rem;
+    padding: 0.8rem 1.2rem;
+    background: linear-gradient(90deg, #2f80ed 60%, #56ccf2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(30, 60, 114, 0.10);
+    transition: background 0.2s, transform 0.15s;
+}
+
+body > div form button:hover,
+body > div form input[type="submit"]:hover {
+    background: linear-gradient(90deg, #56ccf2 0%, #2f80ed 100%);
+    transform: translateY(-2px) scale(1.03);
+}
+
+body > div:first-child {
+    max-width: 320px;
+    min-width: 200px;
+    min-height: 200px;
+    padding: 1.2rem 0.8rem;
+    font-size: 1rem;
+}
+
+body > div:nth-child(2) {
+    min-width: 500px;
+    max-width: 900px;
+    min-height: 400px;
+    padding: 2rem 1.5rem;
+    font-size: 1rem;
+    overflow-x: auto;
+    align-items: stretch;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Style pour les titres dans les divs */
+body > div h2, body > div h3 {
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 8px rgba(30,60,114,0.10);
+}
+
+/* Style pour les tableaux */
+body > div table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.10);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    color: #fff;
+    font-size: 1rem;
+}
+
+body > div th, body > div td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+}
+
+body > div th {
+    background: rgba(44, 130, 201, 0.25);
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+body > div tr:nth-child(even) {
+    background: rgba(255,255,255,0.07);
+}
+
+body > div tr:hover {
+    background: rgba(44, 130, 201, 0.18);
+}
+
+/* Style pour les boutons d'action dans les tableaux ou ailleurs */
+body > div .action-btn, 
+body > div table button {
+    padding: 0.5rem 1rem;
+    margin: 0 0.2rem;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #2f80ed 60%, #56ccf2 100%);
+    color: #fff;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    font-size: 0.95rem;
+}
+
+body > div .action-btn:hover, 
+body > div table button:hover {
+    background: linear-gradient(90deg, #56ccf2 0%, #2f80ed 100%);
+    transform: scale(1.05);
+}
+
+/* Style pour les messages ou alertes */
+body > div .message, 
+body > div .alert {
+    padding: 0.7rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.18);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 500;
+    box-shadow: 0 2px 8px rgba(30, 60, 114, 0.10);
+}
+
+body > div:nth-child(2) #search-form {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    width: 100%;
+}
+
+body > div:nth-child(2) #search-input {
+    width: 320px;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+}
+
+body > div:nth-child(2) .filter-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    height: 36px; /* Hauteur fixe pour s'aligner avec la barre de recherche */
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0;
+}
+
+/* Amélioration du select (liste déroulante) */
+body > div form select {
+    background: rgba(44, 130, 201, 0.18);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    outline: none;
+    transition: background 0.2s;
+}
+
+body > div form select:focus {
+    background: rgba(44, 130, 201, 0.28);
+}
+
+body > div form select option {
+    background: #2a5298;
+    color: #fff;
+}
+
+/* Boutons radio plus compacts et alignés horizontalement */
+body > div form .radio-group {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+body > div form .radio-group label {
+    margin: 0 0.3rem 0 0.2rem;
+    font-weight: 400;
+    font-size: 1rem;
+    color: #e3eafc;
+    letter-spacing: 0.01em;
+}
+
+body > div form input[type="radio"] {
+    accent-color: #2f80ed;
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    vertical-align: middle;
+}
+
+.edit-btn {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.95rem;
+    margin-left: 0.7rem;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #f2994a 60%, #f2c94c 100%);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.edit-btn:hover {
+    background: linear-gradient(90deg, #f2c94c 0%, #f2994a 100%);
+    transform: scale(1.05);
+}
+
+/* Style de la popup */
+body > div:nth-child(2) .filter-popup {
+    display: none;
+    position: absolute;
+    top: 45px; /* Position sous le bouton filtre */
+    left: 0;
+    background: #1e3c72;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    width: 250px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+body > div:nth-child(2) .filter-popup.active {
+    display: block;
+}
+
+/* Style des éléments de la popup */
+body > div:nth-child(2) .filter-group {
+    margin-bottom: 1rem;
+}
+
+body > div:nth-child(2) .filter-group label {
+    display: block;
+    margin-bottom: 0.4rem;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+body > div:nth-child(2) .filter-group select,
+body > div:nth-child(2) .filter-group input {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+body > div:nth-child(2) .apply-filter {
+    width: 100%;
+    padding: 0.6rem;
+    background: linear-gradient(90deg, #2f80ed 60%, #56ccf2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+body > div:nth-child(2) .apply-filter:hover {
+    background: linear-gradient(90deg, #56ccf2 0%, #2f80ed 100%);
+}
+
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    body > div {
+        max-width: 90vw;
+        margin: 1rem auto;
+    }
+}
